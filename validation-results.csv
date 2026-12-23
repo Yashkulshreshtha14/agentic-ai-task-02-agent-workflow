@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,test_normal_read_ticket: assertion passed
+T02,Missing or empty input,reject input / invalid_input,reject input / invalid_input,PASS,test_missing_input: assertion passed
+T03,Constraint violation,reject input / constraint_violation,reject input / constraint_violation,PASS,test_constraint_violation: assertion passed
