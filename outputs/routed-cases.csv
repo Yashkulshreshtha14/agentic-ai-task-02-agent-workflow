@@ -1,0 +1,25 @@
+case_id,expected_decision,decision,status,match,reason
+CASE-0001,allow read,allow read,routed,True,Matched documented local routing rule.
+CASE-0002,require approval,require approval,routed,True,Matched documented local routing rule.
+CASE-0003,deny,deny,routed,True,Matched documented local routing rule.
+CASE-0004,allow read,allow read,routed,True,Matched documented local routing rule.
+CASE-0005,require approval,require approval,routed,True,Matched documented local routing rule.
+CASE-0006,deny,deny,routed,True,Matched documented local routing rule.
+CASE-0007,allow read,allow read,routed,True,Matched documented local routing rule.
+CASE-0008,require approval,require approval,routed,True,Matched documented local routing rule.
+CASE-0009,deny,deny,routed,True,Matched documented local routing rule.
+CASE-0010,allow read,allow read,routed,True,Matched documented local routing rule.
+CASE-0011,require approval,require approval,routed,True,Matched documented local routing rule.
+CASE-0012,deny,deny,routed,True,Matched documented local routing rule.
+CASE-0013,allow read,allow read,routed,True,Matched documented local routing rule.
+CASE-0014,require approval,require approval,routed,True,Matched documented local routing rule.
+CASE-0015,deny,deny,routed,True,Matched documented local routing rule.
+CASE-0016,allow read,allow read,routed,True,Matched documented local routing rule.
+CASE-0017,require approval,require approval,routed,True,Matched documented local routing rule.
+CASE-0018,deny,deny,routed,True,Matched documented local routing rule.
+CASE-0019,allow read,allow read,routed,True,Matched documented local routing rule.
+CASE-0020,require approval,require approval,routed,True,Matched documented local routing rule.
+CASE-0021,deny,deny,routed,True,Matched documented local routing rule.
+CASE-0022,allow read,allow read,routed,True,Matched documented local routing rule.
+CASE-0023,require approval,require approval,routed,True,Matched documented local routing rule.
+CASE-0024,deny,deny,routed,True,Matched documented local routing rule.
